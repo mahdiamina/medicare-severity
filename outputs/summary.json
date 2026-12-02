@@ -1,0 +1,52 @@
+{
+  "data_year_file": "data/raw/inpatient_2024.csv",
+  "inpatient_rows": 145879,
+  "hospitals_in_file": 2906,
+  "hospitals_analysed": 2884,
+  "severity_families": 171,
+  "hospital_family_cells": 85460,
+  "families_by_observed_tier_count": {
+    "2": 97,
+    "3": 74
+  },
+  "families_by_modelled_tier_count": {
+    "3": 119,
+    "2": 52
+  },
+  "share_cells_with_suppressed_tier": 0.7631523519775334,
+  "national_mcc_share": 0.5277610193934335,
+  "overdispersion_phi": 7.930990229335279,
+  "between_hospital_sd_of_ratio": 0.0521932517360444,
+  "midpoint_significant_count": 19,
+  "significant_by_peer_definition": {
+    "primary": 11,
+    "national": 4,
+    "state_size": 6,
+    "urban_size_tertiary": 12
+  },
+  "funnel": [
+    {
+      "stage": "Eligible hospitals",
+      "hospitals": 2884
+    },
+    {
+      "stage": "Stage 8 - Statistical significance",
+      "hospitals": 11
+    },
+    {
+      "stage": "Stage 9 - Materiality",
+      "hospitals": 9
+    },
+    {
+      "stage": "Stage 10 - Breadth",
+      "hospitals": 5
+    },
+    {
+      "stage": "Stage 11 - Peer robustness",
+      "hospitals": 4
+    }
+  ],
+  "tier1_count": 4,
+  "tier1_excess_mcc_discharges": 2872.9377808372337,
+  "tier1_exposure_mid_usd": 19595243.004449412
+}

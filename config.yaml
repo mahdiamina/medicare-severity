@@ -1,0 +1,17 @@
+data:
+  inpatient: data/raw/inpatient_2024.csv
+output_dir: outputs
+suppression_threshold: 11
+peer:
+  primary: [region, size_band, tertiary]
+  alternatives:
+    national: []
+    state_size: [state, size_band]
+    urban_size_tertiary: [urban, size_band, tertiary]
+  smoothing_k: 100
+flags:
+  fdr_q: 0.05
+  min_shrunk_ratio: 1.15
+  min_families: 5
+  min_breadth_share: 0.60
+  min_peer_defs: 3
